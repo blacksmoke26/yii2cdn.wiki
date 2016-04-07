@@ -11,6 +11,7 @@
 1. Open `@app/config/main.php` in your code editor.
 2. Add a new propery `cdn` under `components` section like following code:
 
+
 ```php
 // ...
 'components' => [
@@ -22,9 +23,11 @@
 		'components' => [
         	'font-awesome' => [
             	'css' => [
-                	'css/font-awesome.min.css', // offline version
-                    '@cdn' => '//cdnjs.cloudflare.com/ajax/libs/font-awesome/'
-                     		. '4.5.0/css/font-awesome.min.css', // online version
+                	[
+                    	'css/font-awesome.min.css', // offline version
+                    	'@cdn' => '//cdnjs.cloudflare.com/ajax/libs/font-awesome/'
+                        		. '4.5.0/css/font-awesome.min.css', // online version
+                    ]
                 ]
             ]
 		],
