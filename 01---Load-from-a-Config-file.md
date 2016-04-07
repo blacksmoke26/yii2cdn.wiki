@@ -11,7 +11,7 @@ return [
 		'css' => [
 			[
 				'css/font-awesome.min.css', // offline version
-				'@cdn' => '//xcdnjs.cloudflare.com/ajax/libs/font-awesome/4.5.0/css/font-awesome.min.css', // online version
+				'@cdn' => '//cdnjs.cloudflare.com/ajax/libs/font-awesome/4.5.0/css/font-awesome.min.css', // online version
 			]
 		]
 	]
