@@ -1,11 +1,10 @@
 ```php
 /*
-  Uncomment this line if you are in development environment
-  This line force to use offline files url
   > TRUE will include all of the offline config-files/components/sections/files
-     and will be skipped @cdn tags
+     and @cdn tags will be skipped.
+
   > FALSE will skip all of the offline config-files/components/sections/files
-     and will use @cdn tags
+     and will use @cdn.
 */
 define('YII2CDN_OFFLINE', true);
 
