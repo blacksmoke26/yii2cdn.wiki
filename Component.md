@@ -33,7 +33,7 @@
 *`string`*
 > URL to source directory. If the component directory is icons/font-awesome under cdn directory, you can set the `@src` property as icons/font-awesome.
 
-> Default is `Cdn`'s `basePath` + `component-id` *(e,g., `/cdn/component-id`)*
+> Default is `Cdn`'s `basePath` + `component-id` *(e.g., `/cdn/component-id`)*
 ```php
 // Example
 'font-awesome' => [
@@ -47,7 +47,7 @@
 *`string`*
 > Base url to the `component`. This will override inside `baseUrl` property of [Cdn](https://github.com/blacksmoke26/yii2cdn/blob/master/src/Cdn.php) component.
 
-> Default is `Cdn`'s `baseUrl` + `component-id` *(e,g., `/cdn/component-id`)*
+> Default is `Cdn`'s `baseUrl` + `component-id` *(e.g., `/cdn/component-id`)*
 ```php
 // Example
 'component-id' => [
