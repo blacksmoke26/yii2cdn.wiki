@@ -5,7 +5,7 @@
 * [REFERENCE](https://github.com/blacksmoke26/yii2cdn/tree/api): separate branch containing incomplete api class reference.
 
 ## Quick Start ##
-* [[How you use Yii2cdn]]
+* [[How to use Yii2cdn]]
 
 ## Configuration ##
 * [[Config Structure]]
