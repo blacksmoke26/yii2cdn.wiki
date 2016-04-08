@@ -10,7 +10,7 @@
 ```
 
 *array* `sections`
-> either `js` or `css` or whatever text given will be considered as component section.
+> Either `js` or `css` or whatever text given will be considered as component section.
 ```php
 // Example
 'component-id' => [
@@ -28,7 +28,7 @@
 ## @ Properties *(Optional)*
 
 *optional* *string* `@src`
-> URL to source dirctory. If the component directory is icons/font-awesome under cdn directory, you can set the `@src` property as icons/font-awesome.
+> URL to source directory. If the component directory is icons/font-awesome under cdn directory, you can set the `@src` property as icons/font-awesome.
 
 > Default is `Cdn`'s `basePath` + `component-id`
 ```php
