@@ -12,7 +12,7 @@
  * [[Component Class]]
  * [[Section Class]]
  * [[File Class]]
-* [[Config File Structure]]
+* [[Config Structure]]
  * [[Component]]
  * [[Section]]
  * [[File]]
