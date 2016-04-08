@@ -11,7 +11,7 @@
 * [[Configuration]]
 
 ## Tutorials ##
- * Basic
+ * [[Basic]]
   * [[Force using offline files]]
   * [[Load from a Config file]]
- * Advance
+ * [[Advance]]
