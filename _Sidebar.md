@@ -9,7 +9,6 @@
 
 ## Configuration ##
 * [[Config Structure]]
-* [[CDN]]
 * [[Component]]
 * [[Section]]
 * [[File]]
