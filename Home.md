@@ -4,7 +4,7 @@ Welcome to the yii2cdn wiki!
 
 ## Overview documents ##
 * [README](https://github.com/blacksmoke26/yii2cdn/blob/master/README.md): distributed with yii2cdn, contains a quick overview of yii2cdn's functionality, an example, and the license.
-* [REFERENCE](https://github.com/blacksmoke26/yii2cdn/tree/api): seperate branch containing incomplete api class reference.
+* [REFERENCE](http://blacksmoke26.github.io/yii2cdn/api/): Containing incomplete api class reference.
 
 ## Quick Start ##
 * [[How to use Yii2cdn]]
