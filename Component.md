@@ -1,7 +1,7 @@
 ## Required Parameters
 
 *string* `component-id`
-> An ID of the component, should be unique. A valid name contains [a-zA-Z_][a-zA-Z-_0-9]+.
+> An ID of the component, should be unique. A valid name contains [a-z][a-z-0-9]+.
 ```php
 // Example
 'font-awesome' => [
