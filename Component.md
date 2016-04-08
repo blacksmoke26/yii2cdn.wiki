@@ -54,7 +54,7 @@
 ```
 
 *optional* *boolean* `@offline`
-> URL to source dirctory. If the component directory is icons/font-awesome under cdn directory, you can set the @src property as icons/font-awesome.
+> Use this component as offline. Setting `true` will skip the component when `YII2CDN_OFFLINE` is false.
 
 > Default is `false`
 ```php
