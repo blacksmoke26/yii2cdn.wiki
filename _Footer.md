@@ -1,0 +1,1 @@
+Copyright (c) 2016 [Junaid Atari](http://www.junaidatari.com/) and it's contributes.
