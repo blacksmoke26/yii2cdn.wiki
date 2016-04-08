@@ -8,10 +8,11 @@
 * [[How to use Yii2cdn]]
 
 ## Configuration ##
-* [[Config Structure]]
-* [[Component]]
-* [[Section]]
-* [[File]]
+* CDN
+* [[Config File Structure]]
+ * [[Component]]
+ * [[Section]]
+ * [[File]]
 
 ## Tutorials ##
  * [[Basic]]
