@@ -14,7 +14,7 @@ Welcome to the yii2cdn wiki!
  * [[Component Class]]
  * [[Section Class]]
  * [[File Class]]
-* [[Config File Structure]]
+* [[Config Structure]]
  * [[Component]]
  * [[Section]]
  * [[File]]
