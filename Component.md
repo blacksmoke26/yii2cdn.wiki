@@ -45,7 +45,7 @@
 
 #### @baseUrl
 *`string`*
-> Base url to the `component`. This will override `baseUrl` property of [Cdn](http://blacksmoke26.github.io/yii2cdn/api/class-yii2cdn.Cdn.html) component.
+> Base url to the `component`. This will override `baseUrl` property of [Cdn](http://blacksmoke26.github.io/yii2cdn/api/class-yii2cdn.Cdn.html#$baseUrl) component.
 
 > Default is `Cdn`'s `baseUrl` + `component-id` *(e.g., `/cdn/component-id`)*
 ```php
