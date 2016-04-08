@@ -64,6 +64,6 @@ The base structure of `components`/`configs` (config file) is described in the f
 There are two different ways of using component configuration:
 
 1. Add in `Cdn`'s `component` property.
- * See [[How you use Yii2cdn]]
+ * See [[How to use Yii2cdn]]
 2. Create a `cdn-config` file and paste in it.
  * See [[Load from a Config file]]
