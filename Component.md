@@ -31,7 +31,7 @@
 
 #### @src
 *`string`*
-> URL to source directory. If the component directory is icons/font-awesome under cdn directory, you can set the `@src` property as icons/font-awesome.
+> URL to the source directory. If a component directory is icons/font-awesome under the cdn directory, you can set the `@src` property as icons/font-awesome.
 
 > Default is `Cdn`'s `basePath` + `component-id` *(e.g., `/cdn/component-id`)*
 ```php
@@ -45,7 +45,7 @@
 
 #### @baseUrl
 *`string`*
-> Base url to the `component`. This will override inside `baseUrl` property of [Cdn](https://github.com/blacksmoke26/yii2cdn/blob/master/src/Cdn.php) component.
+> Base url to the `component`. This will override `baseUrl` property of [Cdn](http://blacksmoke26.github.io/yii2cdn/api/class-yii2cdn.Cdn.html) component.
 
 > Default is `Cdn`'s `baseUrl` + `component-id` *(e.g., `/cdn/component-id`)*
 ```php
@@ -59,7 +59,7 @@
 
 #### @offline
 *`boolean`*
-> Use this component as offline. Setting `true` will skip the component when `YII2CDN_OFFLINE` is false.
+> Use component as offline. Setting `true` will skip the component when `YII2CDN_OFFLINE` is set to false.
 
 > Default is `false`
 ```php
@@ -73,7 +73,7 @@
 
 #### @offlineSections
 *`array`*
-> IDs of the sections consider as offline.
+> IDs of the sections consider as offline and will be skipped when `YII2CDN_OFFLINE` is set to false.
 
 > Default is `[]`
 ```php
