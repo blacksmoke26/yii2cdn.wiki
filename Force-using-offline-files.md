@@ -8,5 +8,5 @@
 */
 define('YII2CDN_OFFLINE', true);
 
-$cdn->get('font-awesome')->register();
+Yii::$app->cdn->get('font-awesome')->register();
 ```
