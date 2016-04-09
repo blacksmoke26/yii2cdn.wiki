@@ -22,4 +22,5 @@
   * [[Load from a Config file]]
   * [[Force using offline files]]
   * [[Enable Caching]]
+  * [[Offline mode usage]]
  * Advance
