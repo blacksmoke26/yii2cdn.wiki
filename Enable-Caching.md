@@ -5,7 +5,7 @@
 
 ```php
 return [
-	'component-id' => [
+	'cdn' => [
 		// ...
         'enableCaching' => true,
 		'cacheKey' => '...', // Place your unique cache key here
