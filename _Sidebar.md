@@ -18,8 +18,8 @@
  * [[File]]
 
 ## Tutorials ##
- * [[Basic]]
-  * [[Enable Caching]]
-  * [[Force using offline files]]
+ * Basic
   * [[Load from a Config file]]
- * [[Advance]]
+  * [[Force using offline files]]
+  * [[Enable Caching]]
+ * Advance
