@@ -19,6 +19,7 @@
 
 ## Tutorials ##
  * [[Basic]]
+  * [[Enable Caching]]
   * [[Force using offline files]]
   * [[Load from a Config file]]
  * [[Advance]]
