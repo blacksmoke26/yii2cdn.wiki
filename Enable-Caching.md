@@ -1,16 +1,18 @@
 ## How to enable:
 
-1. Open `@app/config/cdn-config.php` file into code editor.
+1. Open `@app/config/main.php` file into code editor.
 2. Add the following lines to enable caching:
 
 ```php
 return [
+	// ...
 	'cdn' => [
 		// ...
         'enableCaching' => true,
 		'cacheKey' => '...', // Place your unique cache key here
         // ...
-	]
+	],
+    // ...
 ];
 ```
 
