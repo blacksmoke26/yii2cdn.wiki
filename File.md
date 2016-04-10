@@ -2,8 +2,6 @@
 
 Note: Before you continue, I suggest you to read the [[Component]] and [[Section]] wiki pages.
 
-> A name of the section without `@` char at beginning, should be unique. A valid name contains [a-z][a-z0-9]+.
-
 ## Simple
 ```php
 // Syntax
@@ -123,7 +121,7 @@ echo \Yii::$app->cdn->getFileByRoot('font-awesome/css/libmain')->getAttr('attrib
 ```
 
 # Replaceable variables
-> These variables starts with `@` chars and place inside the file name (inside of a string/array's first element. See advance usage on `[[Config Structure]]` wiki page.
+> These variables starts with `@` chars and place inside the file name (inside of a string/array's first element. See advance usage on [[Config Structure]] wiki page.
 
 #### @url(*)
 `*` = `string`
