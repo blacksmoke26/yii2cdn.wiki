@@ -17,10 +17,32 @@
 ]
 ```
 
+## Optional Properties
+
+#### @attributes
+*`array`* Pairs of `key=>value`.
+> Define the section attributes.
+
+> Default is `[]`
+
+```php
+// Example
+'font-awesome' => [
+    // ...
+    'section1' => [
+		'@attributes' => [
+            'foo' => 'bar',
+        ],
+        // ...
+    ],
+    // ...
+]
+```
+
 ## Offline sections
 > Those section will be skipped when the constant `YII2CDN_OFFLINE` value set to `false`. (see [[Force using offline files]] )
 
-> Please use the [`@offlineSections`](Component#offlinesections) property of [`Cdn`](https://github.com/blacksmoke26/yii2cdn/blob/master/src/Cdn.php) to define the offline sections:
+> Please use the [`@offlineSections`](Component#offlinesections) property of the [`Cdn`](https://github.com/blacksmoke26/yii2cdn/blob/master/src/Cdn.php) to define the offline sections:
 ```php
 // Syntax
 'component-id' => [
