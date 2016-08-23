@@ -39,6 +39,23 @@
 ]
 ```
 
+##### How to access attribute?
+```php
+/** @var \yii2cdn\Section $section */
+$section = \Yii::$app->cdn->get('font-awesome')->getSection('css');
+
+// Get attribute value
+echo $section->getAttr('attribute');
+// output: value
+
+// Update/Set attribute
+echo $section->setAttr('attribute', 'value');
+// output: value
+
+// Get all the attributes
+print_r ( $section->getAttributes() );
+```
+
 ## Offline sections
 > Those section will be skipped when the constant `YII2CDN_OFFLINE` value set to `false`. (see [[Force using offline files]] )
 
