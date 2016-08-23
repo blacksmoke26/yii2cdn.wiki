@@ -90,6 +90,51 @@ Note: Before you continue, I suggest you to read the [[Component]] and [[Section
 ]
 ```
 
+### Functional Attributes
+##### registrable
+*`boolean`* (Default value: `true`)
+
+> Disable the registering of this file (for CSS and JavaScript files only)
+
+```php
+// Example
+
+'font-awesome' => [
+    // ...
+    'css' => [
+    	// ...
+    	['icons/font-awesome-min.css',
+        	// Set false to disable registring file as asset.
+        	'registrable'=>false
+        ]
+    	// ...
+    ],
+    // ...
+],
+```
+
+##### timestamp
+*`boolean`* (Default value: `false`)
+
+> Appends file modified time at the end of url. (for CSS and JavaScript no-cdn files only)
+
+```php
+// Example
+
+'font-awesome' => [
+    // ...
+    'css' => [
+    	// ...
+    	['icons/font-awesome-min.css',
+            // output url: ...file.js?v=############ 
+        	'timestamp'=>true
+        ]
+    	// ...
+    ],
+    // ...
+],
+```
+
 ### Additional attributes
 *`mixed`*
 > A `key=>value` pair of an array where `key` starts without `@` char and `value` can be a `mixed` value.
@@ -108,16 +153,22 @@ Note: Before you continue, I suggest you to read the [[Component]] and [[Section
 ],
 ```
 
-##### How to retrieve value?
+##### How to access attribute?
 ```php
-echo \Yii::$app->cdn->getFileByRoot('font-awesome/css/libmain')->getAttr('attribute');
+
+/** @var \yii2cdn\File $file */
+$file = \Yii::$app->cdn->getFileByRoot('font-awesome/css/libmain');
+
+// Get attribute value
+echo $file->getAttr('attribute');
+// output: value
+
+// Update/Set attribute
+echo $file->setAttr('attribute', 'value');
 // output: value
 
 // Get all the attributes
-/*
-\Yii::$app->cdn->getFileByRoot('font-awesome/css/libmain')->getAttributes();
-*/
-
+print_r ( $file->getAttributes() );
 ```
 
 # Replaceable variables
@@ -154,6 +205,42 @@ echo \Yii::$app->cdn->getFileByRoot('font-awesome/css/libmain')->getAttr('attrib
     	// ...
     	'@baseUrl/font-awesome/icons/font-awesome-min.css'],
         // output: /cdn/font-awesome/icons/font-awesome-min.css
+    	// ...
+    ],
+    // ...
+],
+```
+
+#### @thisComponentUrl
+`string`
+> Base Url of it's component.
+
+```php
+// Example
+'font-awesome' => [
+    // ...
+    'css' => [
+    	// ...
+    	'@thisComponentUrl/font-awesome-min.css',
+        // output: /cdn/font-awesome/font-awesome-min.css
+    	// ...
+    ],
+    // ...
+],
+```
+
+#### @thisSectionUrl
+`string`
+> Base Url of it's section.
+
+```php
+// Example
+'font-awesome' => [
+    // ...
+    'css' => [
+    	// ...
+    	'@thisSectionUrl/font-awesome-min.css',
+        // output: /cdn/font-awesome/css/font-awesome-min.css
     	// ...
     ],
     // ...
