@@ -73,6 +73,23 @@
 ]
 ```
 
+##### How to access attribute?
+```php
+/** @var \yii2cdn\Component $comp */
+$comp = \Yii::$app->cdn->get('font-awesome');
+
+// Get attribute value
+echo $comp->getAttr('attribute');
+// output: value
+
+// Update/Set attribute
+echo $comp->setAttr('attribute', 'value');
+// output: value
+
+// Get all the attributes
+print_r ( $comp->getAttributes() );
+```
+
 #### @offline
 *`boolean`*
 > Use component as offline. Setting `true` will skip the component when `YII2CDN_OFFLINE` is set to false.
