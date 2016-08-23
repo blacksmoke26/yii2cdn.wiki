@@ -15,7 +15,17 @@ The base structure of `components`/`configs` (config file) is described in the f
 	],
 	'component-id2' => [
 		'@src' => 'path/to',
+         // Component attributes (optional)
+        '@attributes' => [
+          'name' => 'value',
+          // ...
+        ],
 		'js' => [
+             // Section attributes (optional)
+            '@attributes' => [
+              'name' => 'value',
+              // ...
+            ],
 			'@baseUrl/file1.js',
 			[
 				'file2.js', '@id'=>'xyz', '@cdn' =>'//cdn-url.com/file-1x.min.js'
@@ -41,9 +51,13 @@ The base structure of `components`/`configs` (config file) is described in the f
 		'@offlineSections' => ['css'],
 		'@baseUrl' => '/url4/to',
 		'js' => [
+			'@thisComponentUrl/xyz.js',
+			'@thisSectionUrl/bundle.js',
 			['@baseUrl/file4-js1.js', '@id'=>'fixl'],
 			[
-				'file4-js2.js', '@offline' => true, '@id'=>'xyz', '@options'=>['x'=>'x'], '@cdn' =>'//cdn-url.com/file-4-js2.min.js', 'fooBar' => 'dummy'
+				'file4-js2.js', '@offline' => true, '@id'=>'xyz', '@options'=>['x'=>'x'], '@cdn' =>'//cdn-url.com/file-4-js2.min.js',
+                // File attributes without starting with @ (optional)
+                'fooBar' => 'dummy'
 			],
 			'@baseUrl/file4-js3.js',
 			'@baseUrl/file4-js4.js',
