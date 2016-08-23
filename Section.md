@@ -39,6 +39,30 @@
 ]
 ```
 
+
+### Functional Attributes
+
+##### noNameInPathUrls
+*`boolean`* (Default value: `false`)
+
+> Removes section name from paths and urls.
+
+```php
+// Example
+
+'font-awesome' => [
+    // ...
+    'css' => [
+    	// ...
+    	'@attributes' => [
+        	'noNameInPathUrls'=>false
+        ]
+    	// ...
+    ],
+    // ...
+],
+```
+
 ##### How to access attribute?
 ```php
 /** @var \yii2cdn\Section $section */
