@@ -12,7 +12,7 @@ Note: Before you continue, I suggest you to read the [[Component]] and [[Section
           --------------------
         */        
         # 1. As a string with or without / at beginning
-        'dir/somefile.ext',
+        'somefile.ext',
         # 2. As an array (very first element without a key)
         ['dir/somefile2.ext']
         # 3. As an array with properties (First element should be a filename and without a key)
@@ -291,7 +291,7 @@ print_r ( $file->getAttributes() );
     // ...
     'css' => [
     	// ...
-    	['css/bootstrap-min.css', '@id'=>'core-minified']
+    	['bootstrap-min.css', '@id'=>'core-minified']
     	// ...
     ],
     // ...
