@@ -57,6 +57,22 @@
 ]
 ```
 
+#### @attributes
+*`array`* Pairs of `key=>value`.
+> Define the component attributes.
+
+> Default is `[]`
+```php
+// Example
+'font-awesome' => [
+    // ...
+    '@attributes' => [
+    	'foo' => 'bar',
+    ],
+    // ...
+]
+```
+
 #### @offline
 *`boolean`*
 > Use component as offline. Setting `true` will skip the component when `YII2CDN_OFFLINE` is set to false.
