@@ -90,6 +90,42 @@ Note: Before you continue, I suggest you to read the [[Component]] and [[Section
 ]
 ```
 
+### Additional attributes
+*`mixed`*
+> A `key=>value` pair of an array where `key` starts without `@` char and `value` can be a `mixed` value.
+
+```php
+// Example
+
+'font-awesome' => [
+    // ...
+    'css' => [
+    	// ...
+    	['icons/font-awesome-min.css', '@id'=>'libmain', 'attribute'=>'value']
+    	// ...
+    ],
+    // ...
+],
+```
+
+##### How to access attribute?
+```php
+
+/** @var \yii2cdn\File $file */
+$file = \Yii::$app->cdn->getFileByRoot('font-awesome/css/libmain');
+
+// Get attribute value
+echo $file->getAttr('attribute');
+// output: value
+
+// Update/Set attribute
+echo $file->setAttr('attribute', 'value');
+// output: value
+
+// Get all the attributes
+print_r ( $file->getAttributes() );
+```
+
 ### Functional Attributes
 ##### registrable
 *`boolean`* (Default value: `true`)
@@ -133,42 +169,6 @@ Note: Before you continue, I suggest you to read the [[Component]] and [[Section
     ],
     // ...
 ],
-```
-
-### Additional attributes
-*`mixed`*
-> A `key=>value` pair of an array where `key` starts without `@` char and `value` can be a `mixed` value.
-
-```php
-// Example
-
-'font-awesome' => [
-    // ...
-    'css' => [
-    	// ...
-    	['icons/font-awesome-min.css', '@id'=>'libmain', 'attribute'=>'value']
-    	// ...
-    ],
-    // ...
-],
-```
-
-##### How to access attribute?
-```php
-
-/** @var \yii2cdn\File $file */
-$file = \Yii::$app->cdn->getFileByRoot('font-awesome/css/libmain');
-
-// Get attribute value
-echo $file->getAttr('attribute');
-// output: value
-
-// Update/Set attribute
-echo $file->setAttr('attribute', 'value');
-// output: value
-
-// Get all the attributes
-print_r ( $file->getAttributes() );
 ```
 
 # Replaceable variables
