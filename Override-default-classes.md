@@ -40,7 +40,7 @@ $file = $section->getFile('file-id');
  * Cdn property: `$configLoaderClass`
  * Default class: `\yii2cdn\ConfigLoader`
 
-#### Extandable Class
+### Extandable Class
  1. Create a file `Component.php` under /common/yii2cdn/ directrory
  2. Add the following code:
 
