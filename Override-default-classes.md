@@ -55,7 +55,7 @@ class Component extends \yii2cdn\Component {
 ### Setup in `main.php` File
 ---------------------
 1. Open `@app/config/main.php` in your code editor.
-2. Add a new propery `componentClass` inside the `cdn` component like following code:
+2. Add a new propery `componentClass` inside the `cdn` component like the following example:
 
 
 ```php
