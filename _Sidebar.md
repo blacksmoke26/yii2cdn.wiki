@@ -24,3 +24,4 @@
   * [[Enable Caching]]
   * [[Offline mode usage]]
  * Advance
+  * [[Override default classes]]
