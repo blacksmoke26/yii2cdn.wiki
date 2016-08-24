@@ -9,6 +9,10 @@ Welcome to the yii2cdn wiki!
 ## Quick Start ##
 * [[How to use Yii2cdn]]
 
+## Advance Setup ##
+* [[Basic Application]] (`frontend` only)
+* [[Advance Application]] (`backend`, `frontend` and `common`)
+
 ## Configuration ##
 * [[CDN Class]]
  * [[Component Class]]
