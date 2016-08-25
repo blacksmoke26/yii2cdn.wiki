@@ -29,6 +29,38 @@ var_dump( $cdn->exists('font-awesome', false) );
 // Output: bool(true)
 ```
 
+### getUrl([string|array $str = null])
+Type: `string` | `array`
+
+Get the url of CDN.
+
+#### 1. Url only.
+```php
+echo $cdn->getUrl();
+// Output: /cdn
+```
+#### 2. Append url with filename.
+
+```php
+echo $cdn->getUrl('js/bundle.min.js');
+// Output: /cdn/js/bundle.min.js
+```
+
+#### 3. Append url with multiple filename.
+
+```php
+\yii\helpers\VarDumper::dump( $cdn->getUrl([
+	'bundles/all.min.js',
+    'bundles/all.min.css',
+]), 10, true );
+// Output:
+/*
+[
+  0 => '/cdn/bundle/all.min.js'
+  1 => '/cdn/bundle/all.min.css'
+]
+*/
+```
 
 ### getPath([string|array $str = null])
 Type: `string` | `array`
@@ -73,7 +105,6 @@ Get a component section by root.
 /** @var \yii2cdn\Section $section */
 $section = $cdn->getFileByRoot('font-awesome/css');
 ```
-
 ### getFileByRoot(string $root, [bool $asUrl = false], [bool $throwException = true])
 Type: `\yii2cdn\File` | `string`
 
@@ -90,6 +121,55 @@ $file = $cdn->getFileByRoot('font-awesome/css/core');
 ```php
 echo $cdn->getFileByRoot('font-awesome/css/core', true);
 // Output: ../cdn/font-awesome/css/font-awesome.min.css
+```
+
+### refresh()
+Type: `void`
+
+Clears the cdn cache and repopulate components.
+
+```php
+$cdn->refresh();
+```
+
+### whenOnline(callable $callback)
+Type: `void`
+
+Execute a callback function when CDN status is online.
+
+```php
+/** Example 1: (online) */
+if ( \yii2cdn\Cdn::isOnline() ) {
+	// some logic goes here
+}
+
+/** Example 2: (online event) */
+\Yii::$app->cdn->whenOnline (function ($cdn) {
+	/** @var \yii2cdn\Cdn $cdn */
+    // some logic goes here
+});
+
+
+```
+
+### whenOffline(callable $callback)
+Type: `void`
+
+Execute a callback function when CDN status is offline.
+
+```php
+/** Example 1: (offline) */
+if ( !\yii2cdn\Cdn::isOnline() ) {
+	// some logic goes here
+}
+
+/** Example 2: (offline event) */
+\Yii::$app->cdn->whenOffline (function ($cdn) {
+	/** @var \yii2cdn\Cdn $cdn */
+    // some logic goes here
+});
+
+
 ```
 
 ### refresh()
