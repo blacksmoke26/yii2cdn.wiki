@@ -123,15 +123,6 @@ echo $cdn->getFileByRoot('font-awesome/css/core', true);
 // Output: ../cdn/font-awesome/css/font-awesome.min.css
 ```
 
-### refresh()
-Type: `void`
-
-Clears the cdn cache and repopulate components.
-
-```php
-$cdn->refresh();
-```
-
 ### whenOnline(callable $callback)
 Type: `void`
 
